@@ -38,6 +38,7 @@ app.put('/books/:isbn/copies/:copyNo/return' , bookCopyController.returnCopy)
 app.get('/books/:isbn/copies/:copyNo' , bookCopyController.getCopy)
 app.delete('/books/:isbn/copies/:copyNo' , bookCopyController.deleteCopy)
 app.put('/books/:isbn/copies/:copyNo' , bookCopyController.changeRate) 
+app.post('/books/:isbn/copies' , bookCopyController.createCopy)
 
 
 const bookController = require('./controllers/bookController');
